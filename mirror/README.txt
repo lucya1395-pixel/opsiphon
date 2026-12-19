@@ -1,7 +1,7 @@
 source: https://s3.amazonaws.com/psiphon/web/mjr4-p23r-puwl/server_list_compressed
-mirrored: 2026-12-18T06:56:14Z
-size: 317366 bytes
-sha256: 1be6902626d71f0dc827f95225370838fe91238a9115d79b95bd5c6d65e92d3b
+mirrored: 2026-12-19T12:03:29Z
+size: 320208 bytes
+sha256: 5ec5e304b47c7e34bb802100afb384e432434d991321a9bddeb150587384f876
 
 The list is RSA-signed by Psiphon and verified by the client,
 so this mirror cannot alter it.
